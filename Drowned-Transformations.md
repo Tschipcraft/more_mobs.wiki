@@ -25,7 +25,8 @@
 ![Decayed](https://mc-heads.net/head/24800e5f5e3752d4f69b525cc00dcca8687ae8ca0fb62c45719d9fce451ea45a/100)
 
 ## Atlantis Drowned
-![](https://mc-heads.net/head/c1a73252401a6e946f61dbac0e027d183e0ace58752fa15a64d2449fcf5087b7/100)
+![Atlantis 1](https://mc-heads.net/head/c1a73252401a6e946f61dbac0e027d183e0ace58752fa15a64d2449fcf5087b7/100)
+![Atlantis 2](https://mc-heads.net/head/303d552bff98137a4d20ef1ae6087e717a87ade2ce5a4d9044c776f0e5948a2/100)
 
 ## Deep Dark Drowned
 ![Deep Dark Drowned](https://mc-heads.net/head/cbf8c572a737d8275e3c38abcfebdb125be3b90fc1e5e79e6edd5499aa62bed6/100)
