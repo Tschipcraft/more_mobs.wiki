@@ -1,7 +1,13 @@
-Welcome to the More Mobs wiki!
+## Welcome to the More Mobs wiki!
 
-Features:
+> ⚠ This wiki is not finished yet!
+
+
+
+***
+
+**Data Pack Features:**
 - Variated Mooshrooms
 - Natural Illusioners
 - Upside-down spiders
-- Custom Transformations
+- Custom Mob Heads/Transformations
