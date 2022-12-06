@@ -55,6 +55,6 @@
 - Fancy particles
 
 ## Infested Zombie (!NEW)
-![Infested Zombie](https://mc-heads.net/head/ff12cb51d7c62255356f254809634f78a651cdd6ee265180569ad0ebf2c42016/100)
-- Spawns in warped forests
+
+- Spawns in warped and crimson forests
 - Fancy particles
