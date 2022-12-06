@@ -30,3 +30,7 @@
 ## Deep Dark Drowned
 ![Deep Dark Drowned](https://mc-heads.net/head/cbf8c572a737d8275e3c38abcfebdb125be3b90fc1e5e79e6edd5499aa62bed6/100)
 - Spawns on-top of sculk
+
+## Warped Drowned
+![Warped](https://mc-heads.net/head/ff12cb51d7c62255356f254809634f78a651cdd6ee265180569ad0ebf2c42016/100)
+- Spawns with a warped fungus
