@@ -55,6 +55,6 @@
 - Fancy particles
 
 ## Infested Zombie (!NEW)
-
+![Digested Mushrooms](https://mc-heads.net/head/420ff5b19da524c30993e0487962f9c145c85465492a111d9c383d0f748d59f8/100)
 - Spawns in warped and crimson forests
 - Fancy particles
