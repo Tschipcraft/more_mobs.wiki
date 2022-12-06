@@ -1,7 +1,7 @@
 ## Bloody Zombie
 ![Bloody Zombie](https://mc-heads.net/head/d69db187682da3707a3dbc0ac03de18f6752d7389924761236c3b870eb921c79/100)
 - Spawns everywhere
-- Has Speed I
+- Has Speed III
 
 ## Villager Zombie
 ![Villager Zombie](https://mc-heads.net/head/b7350fd2df430bc4b9aaecd13c51c951e5bfc9f133bad0cdaefe1922a9e47fa3/100)
