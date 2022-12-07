@@ -1,7 +1,7 @@
 ## Bloody Zombie
 ![Bloody Zombie](https://mc-heads.net/head/d69db187682da3707a3dbc0ac03de18f6752d7389924761236c3b870eb921c79/100)
 - Spawns everywhere
-- Has Speed III
+- Speed effect
 
 ## Villager Zombie
 ![Villager Zombie](https://mc-heads.net/head/b7350fd2df430bc4b9aaecd13c51c951e5bfc9f133bad0cdaefe1922a9e47fa3/100)
@@ -25,7 +25,7 @@
 ![Frozen Zombie](https://mc-heads.net/head/1d928ccb7cf758425ea38a5d60bda5169f7dfdaf42146374f9e9c993202fa1be/100)
 ![Frozen Zombie 2](https://mc-heads.net/head/a80dede11ab5241b86e091818771e47989bb38b5c96381d964f2edb55aa99f9e/100)
 - Spawns in snowy biomes
-- Has Slowness I
+- Slowness effect
 
 ## Enderman Zombie
 ![Enderman Zombie](https://mc-heads.net/head/bc732afdd53fa80dbf224fa5f8d0227abe553e01e8820b9fb054fabf4da3b505/100)
