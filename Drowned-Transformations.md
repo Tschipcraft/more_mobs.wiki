@@ -1,7 +1,7 @@
 ## Drowned Captain
 ![Captain 1](https://mc-heads.net/head/e70c6962eea9d1cb0b503ab7b6b81fc504b8bd01f8c41561e0c020b6d366bd02/100)
 ![Captain 2](https://mc-heads.net/head/1da4b1c4ed77bffca24367e8e450ffa2d57c7b56f951d8849e8d33f8ad59e5e2/100)
-- Spawns with raw gold, gold or golden sword
+- Spawns with raw Gold, Gold or golden Sword
 
 ## Drowned Pirate
 ![Pirate](https://mc-heads.net/head/bbe94fd31b82222432f27b60d765a5d622fd76c4e3a8807f9a1d41fb707afae0/100)
@@ -19,7 +19,7 @@
 
 ## Drowned Pillager
 ![Pillager](https://mc-heads.net/head/61411bcb979e84cf194424857e97360d190b290ad71740e9b03e6b30d21193b/100)
-- Spawns with an iron axe
+- Spawns with an Iron Axe
 
 ## Decayed Drowned
 ![Decayed](https://mc-heads.net/head/24800e5f5e3752d4f69b525cc00dcca8687ae8ca0fb62c45719d9fce451ea45a/100)
@@ -34,4 +34,4 @@
 
 ## Warped Drowned (!NEW)
 ![Warped](https://mc-heads.net/head/ff12cb51d7c62255356f254809634f78a651cdd6ee265180569ad0ebf2c42016/100)
-- Spawns with a warped fungus
+- Spawns with a warped Fungus
