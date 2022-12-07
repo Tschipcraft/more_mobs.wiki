@@ -19,24 +19,24 @@
 - Slowness effect
 - Fancy particles
 
-## Crimson Wither Skeleton
+## Crimson Wither Skeleton (!NEW)
 ![Crimson](https://mc-heads.net/head/3a5775eabbbf81f8a9e3fb140fb7dcb0e68c5b2d02e10b1043564125494f1a2f/100)
 - Spawns in Crimson Forests
 - Crimson particles
 
-## Ethreal Wither Skeleton
+## Ethreal Wither Skeleton (!NEW)
 ![Ethreal](https://mc-heads.net/head/b11777916e756443e30a043f2bc9cce0d0fe624bd6192d7ba23f96a1d71b9f3f/100)
 - Spawns in Soul Sand Valleys
 - Soul Fire particles
 
-## Acidic Wither Skeleton
+## Acidic Wither Skeleton (!NEW)
 ![Acidic](https://mc-heads.net/head/4d88e6f71bbe6f03c0558edcd8fe1db09952c91963a6cbb834a3ad13d0544680/100)
 - Spawns in Basalt Deltas
 
 ## Withered Steve
 ![Steve](https://mc-heads.net/head/3460d3547df3b453c51314771b80b9fdb68c0359b1447d8a6f1bc96555769520/100)
 
-## Demon Wither Skeleton
+## Demon Wither Skeleton (!NEW)
 ![Demon](https://mc-heads.net/head/7617d088e77d087cf10f51f6d738bf669e7e085418fec3b8510db72f9c53cc12/100)
 - Speed and Strength effect
 
@@ -49,6 +49,6 @@
 - Spawns with a Totem of Undying and a damaged Netherite Chestplate
 - Rare
 
-## Deep Dark Wither Skeleton
+## Deep Dark Wither Skeleton (!NEW)
 ![Deep Dark](https://mc-heads.net/head/3edbd46cc58c53889f0b55bedd9ee3b9973cc46398e8ea8481b948fc8af28b87/100)
 - Only spawns on-top of sculk
