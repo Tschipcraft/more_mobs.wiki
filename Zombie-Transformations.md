@@ -44,6 +44,7 @@
 ![Miner 1](https://mc-heads.net/head/f644c8f36e21d5ea95624928e3f35a2b4949ce75b2fa68ccd2bc84d9ada0cb7/100)
 ![Miner 2](https://mc-heads.net/head/65a7a4833f4c11f2fd064dc140dfc8b2183064e28655006ad71c6131e073f6c8/100)
 - Spawns in caves
+- Spawns with Coal, Gold Ore and with an Iron or a Stone Pickaxe
 
 ## Rotten Zombie
 ![Rotten Zombie](https://mc-heads.net/head/862ad44182f4b4ae5c815a19e39837639668642a545888d138732ab4f8c5c/100)
