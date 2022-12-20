@@ -7,7 +7,7 @@
 ***
 
 **Data Pack Features:**
-- Variated Mooshrooms
+- [Variated Mooshrooms](https://github.com/Tschipcraft/more_mobs/wiki/Mooshroom-Varation)
 - Natural Illusioners
 - Upside-down spiders
 - Custom Mob Heads/Transformations
