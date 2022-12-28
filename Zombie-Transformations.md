@@ -9,7 +9,7 @@
 
 ## Jungle Zombie
 ![Jungle Zombie](https://mc-heads.net/head/364b3d38faa5da40888e97056a4a572e9d311e906b28b5557c6b4257d267c209/100)
-- Spawns on-top of jungle-related blocks
+- Spawns on top of jungle-related blocks
 
 ## Lake Zombie and Swamp Zombie
 ![Lake Zombie](https://mc-heads.net/head/9d889055b9a9240f52fd7691a5c9329cb7c25850acd044606558838203415f41/100)
@@ -34,11 +34,11 @@
 
 ## Bouldering Zombie (!NEW)
 ![Bouldering Zombie](https://mc-heads.net/head/35232730f9829749011b3494201aa152b4a058a62dbba408b7b45e2417b6750a/100)
-- Spawns in caves
+- Spawns on top of stone
 
 ## Lobber Zombie (!NEW)
 ![Lobber Zombie](https://mc-heads.net/head/ffbd94e6eede19440cf95c530bed9e14e535115a075d4f95604034c2c82651d0/100)
-- Spawns in caves
+- Spawns on top of stone
 
 ## Miner Zombie
 ![Miner 1](https://mc-heads.net/head/f644c8f36e21d5ea95624928e3f35a2b4949ce75b2fa68ccd2bc84d9ada0cb7/100)
@@ -48,11 +48,11 @@
 
 ## Rotten Zombie
 ![Rotten Zombie](https://mc-heads.net/head/862ad44182f4b4ae5c815a19e39837639668642a545888d138732ab4f8c5c/100)
-- Spawns in caves
+- Spawns on top of stone
 
 ## Sculk Zombie (!NEW)
 ![Sculk Zombie](https://mc-heads.net/head/f08dd6b0c712ec1c168f1eacbba2d287ed8eae5577709be5f0ff504701750894/100)
-- Spawns only on-top of sculk
+- Spawns only on top of sculk
 - Fancy particles
 
 ## Infested Zombie (!NEW)
