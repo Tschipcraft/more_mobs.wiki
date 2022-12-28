@@ -10,12 +10,12 @@
 
 ## Pharaoh Servant
 ![Pharaoh Servant](https://mc-heads.net/head/e5b25b1316b28382d2ec5fb627eae81d43c48bf4a5630d62bd636e09e7ab80c9/100)
-- Spawns with a Golden Sword
+- Spawns with a golden sword
 
 ## Pharaoh
 ![Pharaoh](https://mc-heads.net/head/27292c44364864c1614bd79e60de96d9359d6be9ce0aed693fb78fe51caf2d01/100)
-- Spawns with a Golden Sword
+- Spawns with a golden sword
 
 ## Anubis
 ![Anubis](https://mc-heads.net/head/f0f9f5126a6c7023ec08c9f9f0808adab713aca812ecbc025a056052ba505a40/100)
-- Spawns with a Totem of Undying and a Golden Sword
+- Spawns with a Totem of Undying and a golden sword
