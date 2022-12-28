@@ -1,11 +1,11 @@
 ## Drowned Captain
 ![Captain 1](https://mc-heads.net/head/e70c6962eea9d1cb0b503ab7b6b81fc504b8bd01f8c41561e0c020b6d366bd02/100)
 ![Captain 2](https://mc-heads.net/head/1da4b1c4ed77bffca24367e8e450ffa2d57c7b56f951d8849e8d33f8ad59e5e2/100)
-- Spawns with Raw Gold, Gold or Golden Sword
+- Spawns with raw gold, gold or golden sword
 
 ## Drowned Pirate
 ![Pirate](https://mc-heads.net/head/bbe94fd31b82222432f27b60d765a5d622fd76c4e3a8807f9a1d41fb707afae0/100)
-- Spawns with an Iron Sword
+- Spawns with an iron sword
 
 ## Dark Drowned
 ![Dark Drowned](https://mc-heads.net/head/862f40833734f7d9ffa5e81005e9b31234815188628980077267f13c0e560ec6/100)
@@ -19,7 +19,7 @@
 
 ## Drowned Pillager
 ![Pillager](https://mc-heads.net/head/61411bcb979e84cf194424857e97360d190b290ad71740e9b03e6b30d21193b/100)
-- Spawns with an Iron Axe
+- Spawns with an iron axe
 
 ## Decayed Drowned
 ![Decayed](https://mc-heads.net/head/24800e5f5e3752d4f69b525cc00dcca8687ae8ca0fb62c45719d9fce451ea45a/100)
@@ -30,8 +30,8 @@
 
 ## Deep Dark Drowned (!NEW)
 ![Deep Dark Drowned](https://mc-heads.net/head/cbf8c572a737d8275e3c38abcfebdb125be3b90fc1e5e79e6edd5499aa62bed6/100)
-- Spawns on-top of sculk
+- Spawns on top of sculk
 
 ## Warped Drowned (!NEW)
 ![Warped](https://mc-heads.net/head/ff12cb51d7c62255356f254809634f78a651cdd6ee265180569ad0ebf2c42016/100)
-- Spawns with a Warped Fungus
+- Spawns with a warped fungus
