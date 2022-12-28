@@ -75,12 +75,14 @@
 ![Pharaoh Servant](https://mc-heads.net/head/5dc9588125b3fcd534f2cb984d57e0e8bb0b1a04358ce5990f859c02674ed853/100)
 - Spawns only on top of sandstone
 - Spawns with a golden sword
+- Sand particles
 
 ## Golden Pharaoh (!NEW)
 ![Pharaoh](https://mc-heads.net/head/1024900b3d54d1309194d2c2f4c62a95f127df59b82c641547e6e8fee597e6c/100)
 - Spawns only on top of sandstone
 - Spawns with a Totem of Undying
 - Resistance and speed effect
+- Sand particles
 
 ## Piglin Skeleton (!NEW)
 ![Piglin Skeleton](https://mc-heads.net/head/d8160494d2cbf4ead7fdde152e6cf33b7657d8cefdf59bedd1b9da48d75dedc/100)
@@ -91,15 +93,16 @@
 ![Warped Fungus Skeleton](https://mc-heads.net/head/1aac4d1eabb70a4877177ad379fb2b9e46575791ca10f9f440d55cb31891f77d/100)
 - Spawns in warped forests
 - Spawns with a warped fungus on a stick
+- Warped spore particles
 
 ## Deep Dark Skeleton (!NEW)
 ![Deep Dark](https://mc-heads.net/head/cb5b0c77a2d41d8d7144e8a56bb9c456ea9812d1ce665c7867fae849e8c7c931/100)
-- Spawns only on top of sculk
+- Only spawns on top of sculk
 
 ## Deep Dark Monster (!NEW)
 ![Deep Dark Monster](https://mc-heads.net/head/28c89cd333b0fcbca88424259729b88959fae8f89af8d0c120e62102d53c9dbb/100)
-- Spawns only on top of sculk
+- Only spawns on top of sculk
 
 ## Sculk Skeleton (!NEW)
 ![Sculk Skeleton](https://mc-heads.net/head/f5525893feb6139ab5b7724c699c02dc6ce7dd1ca244f1c0ef3dc126e875cad5/100)
-- Spawns only on top of sculk
+- Only spawns on top of sculk
