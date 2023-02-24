@@ -1,4 +1,3 @@
-***
 <p align="center">
 <a href="https://www.curseforge.com/minecraft/texture-packs/more-mobs">
 <img width="40px" alt="CurseForge logo" title="View data pack on CurseForge" src="https://tschipcraft.ddns.net/mod_resources/curseforge.svg">
@@ -32,3 +31,4 @@
 <img width="250px" title="Support me on Ko-fi to help me keep making data packs" alt="Ko-fi button" src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png">
 </a>
 </p>
+<br>
