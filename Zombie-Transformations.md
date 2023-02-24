@@ -3,6 +3,11 @@
 - Spawns everywhere
 - Speed effect
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/bloody_zombie.png">
+</details>
+
 ## Villager Zombie
 ![Villager Zombie](https://mc-heads.net/head/b7350fd2df430bc4b9aaecd13c51c951e5bfc9f133bad0cdaefe1922a9e47fa3/100)
 - Spawns everywhere
@@ -20,6 +25,11 @@
 ## Snowy Zombie
 ![Snowy Zombie](https://mc-heads.net/head/ec35c09e23cb79d5769accd9f1504a9e4aa2a6f2d026e2a54e36919201682f4d/100)
 - Spawns in snowy biomes
+
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/snowy_zombie.png">
+</details>
 
 ## Frozen Zombie
 ![Frozen Zombie](https://mc-heads.net/head/1d928ccb7cf758425ea38a5d60bda5169f7dfdaf42146374f9e9c993202fa1be/100)
