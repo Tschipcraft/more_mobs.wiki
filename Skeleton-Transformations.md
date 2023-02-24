@@ -45,6 +45,11 @@
 - Spawns on top of stone
 - Spawns with a stick
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/rotting_skeleton.png">
+</details>
+
 ## Acidic Skeleton
 ![Acidic Skeleton](https://mc-heads.net/head/b4739031f21b3a141c7c3416de0d7b2979ac75a925e439c6bb07bb19066757f/100)
 - Spawns in caves
