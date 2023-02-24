@@ -3,6 +3,11 @@
 - Spawns with golden boots and golden sword
 - Speed effect
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/bd8e25d3ee57f1c84bae91503394b8c043fe8dad.png">
+</details>
+
 ## Burning Wither Skeleton
 ![Burning](https://mc-heads.net/head/91f4f4dc3b098481d8175d84892c14637859ace6b52417d4edfedf58e6db54f9/100)
 - Spawns with a fire charge
@@ -12,7 +17,12 @@
 ![Magma](https://mc-heads.net/head/16ca145ba435b375f763ff53b4ce04b2a0c873e8ff547e8b14b392fde6fbfd94/100)
 ![Magma Cube](https://mc-heads.net/head/952556c9cfb14d8d8d341db974552c2b30ac00a1f3895ad9d3ee555afdede0a4/100)
 - Spawns with a fire aspect stone sword
-- Lava particles
+- Flame and lava particles
+
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/334cb008216a3549d4fd316de6171335dc7478b9.png">
+</details>
 
 ## Burned Wither Skeleton
 ![Burned](https://mc-heads.net/head/3e1e1e82bf4378a7b139229b561c8f0119bf5655128014d3c5439d898303f1b0/100)
