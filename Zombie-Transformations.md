@@ -12,9 +12,19 @@
 ![Villager Zombie](https://mc-heads.net/head/b7350fd2df430bc4b9aaecd13c51c951e5bfc9f133bad0cdaefe1922a9e47fa3/100)
 - Spawns everywhere
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/villager_zombie.png">
+</details>
+
 ## Jungle Zombie
 ![Jungle Zombie](https://mc-heads.net/head/364b3d38faa5da40888e97056a4a572e9d311e906b28b5557c6b4257d267c209/100)
 - Spawns on top of jungle-related blocks
+
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/jungle_zombie.png">
+</details>
 
 ## Lake Zombie and Swamp Zombie
 ![Lake Zombie](https://mc-heads.net/head/9d889055b9a9240f52fd7691a5c9329cb7c25850acd044606558838203415f41/100)
@@ -69,6 +79,11 @@
 ## Rotten Zombie
 ![Rotten Zombie](https://mc-heads.net/head/862ad44182f4b4ae5c815a19e39837639668642a545888d138732ab4f8c5c/100)
 - Spawns on top of stone
+
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/rotten_zombie.png">
+</details>
 
 ## Sculk Zombie (!NEW)
 ![Sculk Zombie](https://mc-heads.net/head/f08dd6b0c712ec1c168f1eacbba2d287ed8eae5577709be5f0ff504701750894/100)
