@@ -50,6 +50,11 @@
 - Spawns in caves
 - Spawns with a wooden sword
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/1a68439281738c2a79113c08fa35569097cbf27e.png">
+</details>
+
 ## Mossy Skeleton
 ![Mossy](https://mc-heads.net/head/a3fa5ec96d25bf692e52810405b4bf8dcc6897fa6c20d3646fef3c64e03c5b5/100)
 - Spawns on top of jungle leaves, grass blocks and vines
@@ -57,6 +62,11 @@
 ## Overgrown Skeleton
 ![Overgrown](https://mc-heads.net/head/d4186acbfdf2b79db041f9575f8e02f590f6a51ef464b3c4c215dfdaa0eda9a4/100)
 - Spawns on top of grass blocks
+
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/6b764c63116d9fab0c53282a258b00d2f85da6e5.png">
+</details>
 
 ## Zombie Skeleton
 ![Zombie](https://mc-heads.net/head/ce2fbaef331e905d4b2c5e6935def94c8e4c32eca0317d143a441193ae8f824e/100)
@@ -70,6 +80,13 @@
 ![Egyptian Helper](https://mc-heads.net/head/8e55df979ab79749f8b551b4239a469aa769d9b46050aabd9f6d1cee53ed36/100)
 - Spawns on top of sand
 - Spawns with poisonous tipped arrows
+- Sand particles
+
+<details>
+<summary>🔎 In game screenshot</summary>
+Note: This screenshot was taken in an older version of the data pack, when the Pharaoh Servant didn't exist yet. Because of that, the Egyptian Helper is holding a golden sword instead of a bow and tipped arrows.
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/06cded783eda20dbc0aa0c5b8902c61bb325404a.png">
+</details>
 
 ## Pharaoh Servant (!NEW)
 ![Pharaoh Servant](https://mc-heads.net/head/5dc9588125b3fcd534f2cb984d57e0e8bb0b1a04358ce5990f859c02674ed853/100)
