@@ -3,6 +3,11 @@
 - Spawns with an iron sword
 - Speed effect
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/queen_stray.png">
+</details>
+
 ## Alternate
 ![Alternate](https://mc-heads.net/head/6572747a639d2240feeae5c81c6874e6ee7547b599e74546490dc75fa2089186/100)
 
