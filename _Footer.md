@@ -1,3 +1,4 @@
+<br>
 <p align="center">
 <a href="https://www.curseforge.com/minecraft/texture-packs/more-mobs">
 <img width="40px" alt="CurseForge logo" title="View data pack on CurseForge" src="https://tschipcraft.ddns.net/mod_resources/curseforge.svg">
