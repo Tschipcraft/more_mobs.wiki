@@ -12,6 +12,11 @@
 ![Pharaoh Servant](https://mc-heads.net/head/e5b25b1316b28382d2ec5fb627eae81d43c48bf4a5630d62bd636e09e7ab80c9/100)
 - Spawns with a golden sword
 
+<details>
+<summary>🔎 In game screenshot</summary>
+<img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/HJR6V0I2/images/d838d829ef22c088e5366ad33a661a1009adc324.png">
+</details>
+
 ## Pharaoh
 ![Pharaoh](https://mc-heads.net/head/27292c44364864c1614bd79e60de96d9359d6be9ce0aed693fb78fe51caf2d01/100)
 - Spawns with a golden sword
