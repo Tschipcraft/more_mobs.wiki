@@ -13,7 +13,7 @@
 </a>
 
 <a href="https://www.planetminecraft.com/data-pack/more-mobs-4988371/">
-<img width="40px" alt="PlanetMinecraft logo" title="View data pack on PlanetMinecraft" src="https://www.planetminecraft.com/images/layout/favicon-64.png">
+<img width="40px" alt="PlanetMinecraft logo" title="View data pack on PlanetMinecraft" src="https://www.planetminecraft.com/images/layout/favicon-128.png">
 </a>
 
 <a href="https://tschipcraft.ddns.net/en/more_mobs.html">
