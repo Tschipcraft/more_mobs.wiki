@@ -22,7 +22,7 @@
 <br>
 This menu can be accessed with the command `/function more_mobs:settings` in game.
 
-The Minecraft version checker notifications, when you are playing on a snapshot, can be turned off with the command `/scoreboard players set global tvc_ignore 1`.
+This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set global tvc_ignore 1`.
 
 ***
 
