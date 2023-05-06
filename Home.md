@@ -1,8 +1,6 @@
-## Welcome to the More Mobs wiki!
+<h2 align="center">Welcome to the More Mobs wiki!</h2>
 
-***
-
-### **Data Pack Features:**
+### **Wiki Pages:**
 - [[Variated Mooshrooms|Mooshroom-Varation]]
 - [[Upside down spiders|Upside-Down-Spiders]]
 - Custom Mob Heads/Transformations:
@@ -17,8 +15,13 @@
   - [[Evoker Transformation|Evoker-Transformations-(!NEW)]]
   - [[Vindicator Transformation|Vindicator-Transformations-(!NEW)]]
 
+### **Menu:**
+![Menu](https://github.com/Tschipcraft/more_mobs/blob/master/wiki/menu.svg)
+<br>
+This menu can be accessed with the command `/trigger menu`.
+
 ### **Available Settings:**
-![Custom Heads: on/off; Drop Custom Heads: on/off; Upside Down Spiders: on/off](https://tschipcraft.ddns.net/mod_resources/more_mobs/settings.png)
+![Custom Heads: on/off; Drop Custom Heads: on/off; Upside Down Spiders: on/off](https://github.com/Tschipcraft/more_mobs/blob/master/wiki/settings.svg)
 <br>
 This menu can be accessed with the command `/function more_mobs:settings` in game.
 
