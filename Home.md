@@ -45,7 +45,6 @@ To exclude a specific mob type, for example all zombies, you will have to edit t
     "replace": false,
     "values": [
         "minecraft:mooshroom",
-        "minecraft:evoker",
         "minecraft:skeleton",
         "minecraft:stray",
         "minecraft:wither_skeleton",
