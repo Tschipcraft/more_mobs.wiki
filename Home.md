@@ -61,6 +61,9 @@ To exclude a specific mob type, for example all zombies, you will have to edit t
 
 </details>
 
+#### Piglins
+
+Piglins are not located inside the parsable.json file to preserve compatibility with pre-1.16 Minecraft versions. A way to disable Piglins will be added in the future.
 
 #### For Developers
 
