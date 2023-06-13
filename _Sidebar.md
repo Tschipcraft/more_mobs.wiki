@@ -8,10 +8,10 @@
   - [[Zombie Transformation|Zombie-Transformations]]
   - [[Husk Transformation|Husk-Transformations]]
   - [[Drowned Transformation|Drowned-Transformations]]
-  - [[Piglin Transformation|Piglin-Transformations-(!NEW)]]
-  - [[Pillager Transformation|Pillager-Transformations-(!NEW)]]
-  - [[Evoker Transformation|Evoker-Transformations-(!NEW)]]
-  - [[Vindicator Transformation|Vindicator-Transformations-(!NEW)]]
+  - [[Piglin Transformation|Piglin-Transformations]]
+  - [[Pillager Transformation|Pillager-Transformations]]
+  - [[Evoker Transformation|Evoker-Transformations]]
+  - [[Vindicator Transformation|Vindicator-Transformations]]
 
 
 [[Return to start|Home]]
