@@ -1,7 +1,7 @@
 <p align="center">
 Spiders now hang upside down from ceilings
 </p><p align="center">
-<img alt="Spider upside down" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/spider.png">
+<img alt="Spider upside down" height="156px" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/spider.webp">
 </p>
 
 ***
