@@ -5,7 +5,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/bloody_zombie.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/bloody_zombie.webp">
 </details>
 
 ## Villager Zombie
@@ -14,7 +14,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/villager_zombie.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/villager_zombie.webp">
 </details>
 
 ## Jungle Zombie
@@ -23,7 +23,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/jungle_zombie.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/jungle_zombie.webp">
 </details>
 
 ## Lake Zombie and Swamp Zombie
@@ -38,7 +38,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/snowy_zombie.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/snowy_zombie.webp">
 </details>
 
 ## Frozen Zombie
@@ -82,7 +82,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/rotten_zombie.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/rotten_zombie.webp">
 </details>
 
 ## Sculk Zombie (!NEW)
