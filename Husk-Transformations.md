@@ -3,7 +3,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/dark_husk.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/dark_husk.webp">
 </details>
 
 ## Villager Husk
@@ -12,7 +12,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/villager_husk.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/villager_husk.webp">
 </details>
 
 ## Mummy
@@ -20,7 +20,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/mummy_husk.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/mummy_husk.webp">
 </details>
 
 ## Pharaoh Servant
