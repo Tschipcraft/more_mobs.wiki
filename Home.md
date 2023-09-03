@@ -30,6 +30,7 @@ This menu can be accessed with the command `/function more_mobs:settings` or via
 * **Add additional loot to some mobs:** If turned on, some mobs will receive additional loot. This includes for example low value tools and low value fishing loot. This loot is also documented in this wiki for every custom head in the Mob Transformation pages. (Default: true)
   * **Add additional valuable loot to some mobs:** If turned on, some mobs will receive additional, considerably valuable loot. This includes for example Dragon Breath, Totem of Undying and Elytra. (Default: true)
 * **Upside Down Spiders:** If enabled, spiders hanging on the ceiling will turn upside down. (Default: true)
+* **Let mobs with custom heads burn in daylight:** If enabled, undead mobs with custom heads will burn in the daylight. (Default: true) (Only available in Minecraft 1.19.4 and above)
 
 This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
 
