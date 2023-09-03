@@ -5,7 +5,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/queen_stray.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/queen_stray.webp">
 </details>
 
 ## Alternate
