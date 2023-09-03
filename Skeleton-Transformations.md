@@ -47,7 +47,7 @@
 
 <details>
 <summary>🔎 In game screenshot</summary>
-<img alt="Screenshot" src="https://tschipcraft.ddns.net/mod_resources/more_mobs/rotting_skeleton.png">
+<img alt="Screenshot" src="https://raw.githubusercontent.com/Tschipcraft/more_mobs/master/wiki/images/rotting_skeleton.webp">
 </details>
 
 ## Acidic Skeleton
