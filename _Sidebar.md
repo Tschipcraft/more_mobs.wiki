@@ -1,4 +1,4 @@
-### **Data Pack Features:**
+### **Wiki Content**
 - [[Variated Mooshrooms|Mooshroom-Varation]]
 - [[Upside down spiders|Upside-Down-Spiders]]
 - Custom Mob Heads/Transformations:
@@ -12,6 +12,7 @@
   - [[Pillager Transformation|Pillager-Transformations]]
   - [[Evoker Transformation|Evoker-Transformations]]
   - [[Vindicator Transformation|Vindicator-Transformations]]
+- [[Exclude Mobs|Exclude-Mobs]]
 
 
-[[Return to start|Home]]
+[[Return to Home|Home]]
