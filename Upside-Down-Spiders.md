@@ -8,7 +8,7 @@ Spiders now hang upside down from ceilings
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/info.svg">
   <img alt="Info:" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/info.svg">
 </picture><br>
-This feature sadly does not work anymore in Minecraft 1.20.3 and above due to changes in how entity names are parsed. See <a href=https://bugs.mojang.com/browse/MC-267259>MC-267259</a> and vote for <a href="https://bugs.mojang.com/browse/MC-128225">MC-128225</a>.
+Unfortunately, this feature does not work in Minecraft 1.20.3 through 1.21.3 due to changes in how entity names are parsed. See <a href="https://bugs.mojang.com/browse/MC-128225">MC-128225</a>.
 
 
 ***
